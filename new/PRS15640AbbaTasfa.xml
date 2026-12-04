@@ -45,11 +45,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <body>
             <listPerson>
                 <person sex="1">
-                    <persName xml:lang="gez" xml:id="n1">ተስፋ፡ ሥላሴ፡</persName>
+                    <persName xml:lang="gez" xml:id="n1" type="monastic">ተስፋ፡ ሥላሴ፡</persName>
                     <persName xml:lang="gez" type="normalized" corresp="#n1">Tasfā Śǝllāse</persName>
-                    <persName><roleName type="title">ʾabbā</roleName> </persName>
+                    <persName><roleName type="title">ʾabbā</roleName></persName>
                     <faith type="EOTC"/>
                     <occupation type="literary">scribe</occupation>
+                    <occupation type="ecclesiastic">monk</occupation>
                     <floruit notBefore="1924" notAfter="1926">Sometime around 1925</floruit>
                 </person>
                 <listRelation>
