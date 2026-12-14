@@ -34,10 +34,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </abstract>
             <langUsage>
                 <language ident="en">English</language>
+                <language ident="la">Latin</language>
             </langUsage>
         </profileDesc>
         <revisionDesc>
             <change who="MKr" when="2022-10-05">Created entity</change>
+            <change when="2026-12-14" who="ESh">Added the second occupation and the alternative name</change>
         </revisionDesc>
     </teiHeader>
     <text>
@@ -46,14 +48,18 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <person sameAs="wd:Q61283" sex="1">
                     <persName xml:id="n1">
                         <forename>Franz</forename> <surname>Ehrle</surname></persName>
+                    <persName xml:id="n2" type="alt" xml:lang="la">
+                        <forename>Franciscus</forename> <surname>Ehrle</surname></persName> 
                     <faith type="Catholicism"/>
-                   <occupation type="ecclesiastic">Prefect of the <ref type="ins" corresp="INS0003BAV">Vatican Library</ref></occupation>
-                    <birth>1845</birth>
-                    <death>1934</death>
+                    <occupation type="ecclesiastic">cardinal</occupation>
+                   <occupation type="ecclesiastic">prefect of the <ref type="ins" corresp="INS0003BAV">Vatican Library</ref></occupation>
+                    <birth when="1845-10-17">17 October 1845</birth>
+                    <death when="1934-03-31">31 March 1934</death>
                     <floruit/>
                 </person>
                 <listRelation>
 <relation name="lawd:hasAttestation" active="PRS13926Ehrle" passive="BAVet151"/>
+                    <relation name="lawd:hasAttestation" active="PRS13926Ehrle" passive="BAVet144"/>
                 </listRelation>
             </listPerson><!---->
         </body>
