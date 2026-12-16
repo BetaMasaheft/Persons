@@ -27,37 +27,37 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <encodingDesc>
             <p>A digital born TEI file</p>
         </encodingDesc>
-        <t:profileDesc xmlns:t="http://www.tei-c.org/ns/1.0">
+        <profileDesc>
             <creation/>
-            <t:abstract>
+            <abstract>
                 <p/>
-            </t:abstract>
-            <t:langUsage>
-                <t:language ident="en">English</t:language>
-                <t:language ident="gez">Gǝʿǝz</t:language>
-            </t:langUsage>
-        </t:profileDesc>
-        <t:revisionDesc xmlns:t="http://www.tei-c.org/ns/1.0">
+            </abstract>
+            <langUsage>
+                <language ident="en">English</language>
+                <language ident="gez">Gǝʿǝz</language>
+            </langUsage>
+        </profileDesc>
+        <revisionDesc>
             <change who="DN" when="2026-12-15">Created stub</change>
-        </t:revisionDesc>
+        </revisionDesc>
     </teiHeader>
-    <t:text xmlns:t="http://www.tei-c.org/ns/1.0">
+    <text>
         <body>
-            <t:listPerson>
-                <t:person sex="1">
+            <listPerson>
+                <person sex="1">
                     <persName xml:lang="gez" xml:id="n1">ማቴዎስ፡</persName>
                     <persName xml:lang="gez" type="normalized" corresp="#n1">Mātewos</persName>
-                    <t:faith type="EOTC"/>
+                    <faith type="EOTC"/>
                     <occupation type="ecclesiastic"/>
-                    <t:nationality type="Ethiopia"/>
-                    <t:birth/>
-                    <t:death/>
-                    <t:floruit/>
-                </t:person>
+                    <nationality type="Ethiopia"/>
+                    <birth/>
+                    <death/>
+                    <floruit/>
+                </person>
                 <listRelation>
                     <relation name="lawd:hasAttestation" active="PRS15643Matewos" passive="EEKM001"/>
                 </listRelation>
-            </t:listPerson><!---->
+            </listPerson><!---->
         </body>
-    </t:text>
+    </text>
 </TEI>
