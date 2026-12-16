@@ -34,25 +34,25 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </abstract>
             <langUsage>
                 <language ident="en">English</language>
-                <language ident="gez">Gǝʿǝz</language>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-16">Created stub</change>
+            <change who="CH" when="2026-12-16">Created record</change>
+            <change who="CH" when="2026-12-16">Expanded record and reviewed by Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <listPerson>
-                <person sex="1">
-                    <persName xml:id="n1">Alfredo Siniscalchi</persName>
+                <person sex="1" sameAs="wd:Q3611504">
+                    <persName><forename>Alfredo</forename> <surname>Siniscalchi</surname></persName>
                     <occupation type="political"/>
                     <nationality type="Italy"/>
-                    <birth/>
-                    <death/>
-                    <floruit/>
+                    <birth when="1885-02-22">22 February 1885</birth>
+                    <death when="1954-03-03">3 March 1954</death>
+                    <floruit notBefore="1936" notAfter="1938">He was the Italian governor of Addis Ababa from 1936 to 1938</floruit>
                 </person>
-            </listPerson><!---->
+            </listPerson>
         </body>
     </text>
 </TEI>
