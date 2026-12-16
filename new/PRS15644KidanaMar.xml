@@ -5,7 +5,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>ኪዳነ፡ ማርያም፡</title>
+                <title>Kidāna Māryām</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="CH"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -38,7 +38,8 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-15">Created stub</change>
+            <change who="CH" when="2026-12-15">Created record</change>
+            <change who="CH" when="2026-12-16">Expanded record</change>
         </revisionDesc>
     </teiHeader>
     <text>
@@ -46,13 +47,14 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             <listPerson>
                 <person sex="1">
                     <persName xml:lang="gez" xml:id="n1">ኪዳነ፡ ማርያም፡</persName>
-                    <persName xml:lang="gez" type="normalized" corresp="#n1"/>
-                    <floruit/>
+                    <persName xml:lang="gez" type="normalized" corresp="#n1">Kidāna Māryām</persName>
+                    <floruit notBefore="1600" notAfter="1899">17th, 18th or 19th century</floruit>
                 </person>
                 <listRelation>
-                    <relation name="saws:hasOwned" active="PRS15644KidanaMar" passive="ANLcr108"/>
+                    <relation name="saws:hasOwned" active="PRS15644KidanaMar" passive="ANLcr108"><desc>He was mentioned in a note together with six other persons.
+                        He was therefore one of the owners of the manuscript.</desc></relation>
                 </listRelation>
-            </listPerson><!---->
+            </listPerson>
         </body>
     </text>
 </TEI>
