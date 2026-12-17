@@ -4,7 +4,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title>Admasu</title>
+            <title>ʾAdmāsu</title>
             <author/>
          </titleStmt>
          <publicationStmt>
@@ -32,26 +32,44 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
          </xi:include>
       </encodingDesc>
       <profileDesc>
-         <langUsage><language ident="en">English</language></langUsage>
+         <langUsage><language ident="en">English</language><language ident="am">Amharic</language></langUsage>
       </profileDesc>
       <revisionDesc>
          <change who="PL" when="2016-04-28">batch updated according to requirements and issues.</change>
          <change who="PL" when="2016-03-21"> Created file from
                                                   google spreadsheet </change>
          <change who="ES" when="2016-02-09">CREATED: person</change>
+         <change when="2026-12-17" who="MK">added details</change>
       </revisionDesc>
    </teiHeader>
    <text xml:base="https://betamasaheft.eu/">
       <body>
          <listPerson>
             <person sex="1">
+               <persName xml:lang="am" xml:id="n1" type="birth">አድማሱ፡</persName>
+               <persName xml:lang="am" corresp="#n1" type="normalized">ʾAdmāsu</persName>
                <persName>
-                  
-                  Admasu
+                  <roleName type="title">ʾalaqā</roleName>
                </persName>
-               <occupation> aläqa </occupation>
+               <floruit notBefore="1880" notAfter="1920">Together with <persName ref="PRS4906Gwellela"><roleName type="rank">Fitāwrāri</roleName>Gʷǝllǝlāt</persName> he plotted  against
+                  <persName ref="PRS7006Menilek"><roleName type="title">King</roleName> Mǝnilǝk II</persName>, planning to assassinate him. When the plot was discovered, he was sentenced to death
+               but later, thanks to the support of influential lords, he was pardoned.</floruit>
             </person>
+            <listRelation>
+               <relation name="snap:AllianceWith" active="PRS1430Admasu" passive="PRS4906Gwellela"/>
+               <relation name="snap:AllianceWith" active="PRS1430Admasu" passive="PRS6841MasasaW"></relation>
+            </listRelation>
          </listPerson>
+         <listBibl type="secondary">
+            <bibl> 
+               <ptr target="bm:Stoffregen2007Mashasha"/><citedRange>832</citedRange>
+            </bibl>
+         </listBibl>
+         <listBibl type="secondary">
+            <bibl> 
+               <ptr target="bm:Coppet1930ChrMenelik"/><citedRange>327</citedRange>
+            </bibl>
+         </listBibl>
       </body>
    </text>
 </TEI>
