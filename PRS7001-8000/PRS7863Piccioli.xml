@@ -4,7 +4,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title>Piccioli</title>
+            <title>Angelo Piccioli</title>
             <author/>
          </titleStmt>
          <publicationStmt>
@@ -39,19 +39,22 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
          <change who="PL" when="2016-03-21"> Created file from
                                                   google spreadsheet </change>
          <change who="ES" when="2016-02-09">CREATED: person</change>
+         <change who="CH" when="2026-12-18">Added wikidata and updated record</change>
       </revisionDesc>
    </teiHeader>
    <text xml:base="https://betamasaheft.eu/">
       <body>
          <listPerson>
-            <person sex="1">
-               <persName>
-                   Angelo
-                  Piccioli
-               </persName>
-               <occupation> mil. </occupation>
+            <person sex="1" sameAs="wd:Q3617155">
+               <persName><forename>Angelo</forename> <surname>Piccioli</surname></persName>
+               <occupation type="literary">writer and editor of the journal ‘Rivista delle Colonie’ (R. C.)</occupation>
+               <occupation type="political">superintendent for education in the schools in Tripolitania</occupation>
+               <nationality type="Italy"/>
+               <birth when="1886">1886</birth>
+               <death when="1945">1945</death>
             </person>
          </listPerson>
+         <!-- Add listBibl with Giampaolo Calchi Novati in EAe IV, p. 393a-b and Gabriele Ciampi in EAe V, p. 365a-367a -->
       </body>
    </text>
 </TEI>
