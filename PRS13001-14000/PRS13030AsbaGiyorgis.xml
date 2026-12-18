@@ -5,7 +5,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>ʾAsba Giyorgis </title>
+                <title>ʿAsba Giyorgis </title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="MKr"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -39,16 +39,17 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         </profileDesc>
         <revisionDesc>
             <change who="MKr" when="2020-06-06">Created entity</change>
-            <change when="2026-12-18" who="CH">Updated transcription</change>
+            <change when="2026-12-18" who="CH">Updated transcription and added standard form</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <listPerson>
                 <person sex="1">
-                    <persName xml:lang="gez" xml:id="n1">አስበ፡ ጊዮርጊስ፡</persName>
-                    <persName xml:lang="gez" type="normalized" corresp="#n1" >ʾAsba Giyorgis</persName>
-
+                    <persName xml:lang="gez" xml:id="n1">ዐስበ፡ ጊዮርጊስ፡</persName>
+                    <persName xml:lang="gez" type="normalized" corresp="#n1" >ʿAsba Giyorgis</persName>
+                    <persName xml:lang="gez" xml:id="n2">አስበ፡ ጊዮርጊስ፡</persName>
+                    <persName xml:lang="gez" type="normalized" corresp="#n2" >ʾAsba Giyorgis</persName>
                     <nationality type="Ethiopia"/>
                     <birth/>
                     <death/>
