@@ -38,21 +38,23 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-18">Created stub</change>
+            <change who="CH" when="2026-12-18">Created record</change>
+            <change when="2026-12-18" who="CH">Expanded record being reviewed by Magdalena Krzyżanowska and Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <listPerson>
                 <person sex="2">
-                    <persName xml:lang="gez" xml:id="n1">ʾƎśśeta Māryām</persName>
-                    <persName xml:lang="gez" type="normalized" corresp="#n1"/>
-                    <floruit/>
+                    <persName xml:lang="gez" xml:id="n1">እሤተ፡ ማርያም፡</persName>
+                    <persName xml:lang="gez" type="normalized" corresp="#n1">ʾƎśśeta Māryām</persName>
+                    <floruit notBefore="1900" notAfter="1916">Beginning of the twentieth century</floruit>
                 </person>
                 <listRelation>
                     <relation name="saws:hasOwned" active="PRS15653EssetaMar" passive="ANLcr109"/>
+                    <relation name="betmas:wifeOf" active="PRS15653EssetaMar" passive="PRS13030AsbaGiyorgis"/>
                 </listRelation>
-            </listPerson><!---->
+            </listPerson>
         </body>
     </text>
 </TEI>
