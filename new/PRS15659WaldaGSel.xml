@@ -5,7 +5,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Walda Gabra Sǝllāse</title>
+                <title>Walda Gabra Śǝllāse</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="CH"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -38,21 +38,24 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-21">Created stub</change>
+            <change who="CH" when="2026-12-21">Created record</change>
+            <change who="CH" when="2026-12-21">Expanded record as reviewed by Elizaveta Shvarts</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <listPerson>
                 <person sex="1">
-                    <persName xml:lang="gez" xml:id="n1">Walda Gabra Sǝllāse</persName>
-                    <persName xml:lang="gez" type="normalized" corresp="#n1"/>
-                    <floruit/>
+                    <persName xml:lang="gez" xml:id="n1">ወልደ፡ ገብረ፡ ሥላሴ፡</persName>
+                    <persName xml:lang="gez" type="normalized" corresp="#n1">Walda Gabra Śǝllāse</persName>
+                    <persName xml:lang="gez" xml:id="n2">ወልደ፡ ገብረ፡ ስላሴ፡</persName>
+                    <persName xml:lang="gez" type="normalized" corresp="#n2">Walda Gabra Sǝllāse</persName>
+                    <floruit from="1900" to="1949">First half of the twentieth century</floruit>
                 </person>
                 <listRelation>
                     <relation name="saws:hasOwned" active="PRS15659WaldaGSel" passive="ANLcr110"/>
                 </listRelation>
-            </listPerson><!---->
+            </listPerson>
         </body>
     </text>
 </TEI>
