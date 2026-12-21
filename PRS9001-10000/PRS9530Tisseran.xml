@@ -4,7 +4,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title>Tisserant</title>
+            <title>Eugène Tisserant</title>
             <author/>
          </titleStmt>
          <publicationStmt>
@@ -39,18 +39,24 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
          <change who="PL" when="2016-03-21"> Created file from
                                                   google spreadsheet </change>
          <change who="ES" when="2016-02-09">CREATED: person</change>
+         <change when="2026-12-21" who="ESh">updated the encoding, added wikidata as well as some other information</change>
       </revisionDesc>
    </teiHeader>
    <text xml:base="https://betamasaheft.eu/">
       <body>
          <listPerson>
-            <person sex="1">
-               <persName>
-                   Eugène-Gabriel
-                  Tisserant
-               </persName>
-               <occupation> cardinal</occupation>
-               <occupation> sch. </occupation>
+            <person sex="1" sameAs="wd:Q648584">
+               <persName xml:id="n1">
+                  <forename>Eugène</forename> <surname>Tisserant</surname></persName>
+               <persName xml:id="n2" type="alt">
+                  <forename>Eugène-Gabriel-Gervais-Laurent</forename> <surname>Tisserant</surname></persName> 
+               <faith type="Catholicism"/>
+               <persName><roleName type="title">cardinal</roleName></persName>
+               <occupation type="ecclesiastic">priest</occupation>
+               <occupation type="academic">scholar</occupation>
+               <occupation type="ecclesiastic">prefect of the <ref type="ins" corresp="INS0003BAV">Vatican Library</ref></occupation>
+               <birth when="1884-03-24">24 March 1884</birth>
+               <death when="1972-02-21">21 February 1972</death>
             </person>
          </listPerson>
       </body>
